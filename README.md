@@ -8,7 +8,11 @@ Untuk mengatasi permasalahan tersebut, diperlukan penerapan konsep Smart Energy 
 Oleh karena itu, proyek ini bertujuan mengembangkan sistem prediksi penggunaan energi listrik rumah tangga berbasis AI agar pengguna dapat mengetahui perkiraan konsumsi listrik dan meningkatkan efisiensi penggunaan energi.
 # Algoritma yang dibandingkan
 1.Random forest
+
 2.decision tree
+
 3.Long Short Term Memory (LSTM)
+
 4.Arima (Autoregressive Integrated  Moving  Average)
+
 5.Support Vector Machine (SVM) 
