@@ -2,17 +2,15 @@
 
 ## 1. Latar Belakang
 
-Energi listrik merupakan salah satu kebutuhan utama dalam kehidupan sehari-hari. Penggunaan berbagai peralatan elektronik rumah tangga menyebabkan konsumsi energi listrik mengalami perubahan dari waktu ke waktu. Oleh karena itu, diperlukan sistem yang dapat memantau dan memperkirakan konsumsi energi listrik agar pengguna dapat mengetahui pola penggunaan energi serta melakukan pengelolaan konsumsi listrik secara lebih efektif.
+Energi listrik merupakan kebutuhan utama rumah tangga. Penggunaan berbagai peralatan elektronik menyebabkan konsumsi energi berubah-ubah sehingga diperlukan sistem untuk memantau dan memperkirakan penggunaan energi listrik.
 
-Perkembangan teknologi Internet of Things (IoT) memungkinkan pengukuran dan pemantauan energi listrik dilakukan secara otomatis. Salah satu perangkat yang dapat digunakan adalah ESP32 sebagai mikrokontroler dan PZEM-004T sebagai modul pengukuran parameter listrik. PZEM-004T dapat mengukur tegangan, arus, daya aktif, energi listrik, frekuensi, dan faktor daya. Data hasil pengukuran kemudian dapat dibaca oleh ESP32 dan dikirimkan melalui jaringan Wi-Fi untuk disimpan dan diolah lebih lanjut.
+Perkembangan teknologi Internet of Things (IoT) memungkinkan pemantauan energi secara otomatis menggunakan ESP32 sebagai mikrokontroler dan PZEM-004T sebagai modul pengukuran listrik. Data pengukuran dapat dikirim melalui Wi-Fi untuk disimpan dan dianalisis.
 
-Selain pemantauan, data historis konsumsi energi listrik juga dapat dimanfaatkan untuk melakukan prediksi menggunakan algoritma Machine Learning. Prediksi konsumsi energi dapat membantu memperkirakan kebutuhan energi pada periode berikutnya dan memberikan informasi tambahan dalam pengelolaan penggunaan listrik rumah tangga.
+Data historis konsumsi listrik juga dapat dimanfaatkan untuk melakukan prediksi menggunakan Machine Learning. Penelitian ini membandingkan lima algoritma, yaitu Decision Tree, Random Forest, SVR, ARIMA, dan LSTM, menggunakan dataset Individual Household Electric Power Consumption dari UCI Machine Learning Repository.
 
-Penelitian ini berfokus pada analisis perbandingan lima algoritma Machine Learning, yaitu Decision Tree Regressor, Random Forest Regressor, Support Vector Regression (SVR), Autoregressive Integrated Moving Average (ARIMA), dan Long Short-Term Memory (LSTM). Pengujian dilakukan menggunakan dataset publik *Individual Household Electric Power Consumption* dari UCI Machine Learning Repository.
+Data diolah menjadi estimasi konsumsi energi harian, kemudian digunakan untuk melatih dan menguji setiap algoritma. Performa prediksi dievaluasi menggunakan MAE, RMSE, dan MAPE untuk mengetahui algoritma dengan tingkat kesalahan paling rendah.
 
-Data tersebut diolah melalui tahapan preprocessing untuk menghasilkan estimasi konsumsi energi harian. Selanjutnya, setiap algoritma dilatih dan diuji menggunakan pembagian data berdasarkan urutan waktu. Hasil prediksi dievaluasi menggunakan Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), dan Mean Absolute Percentage Error (MAPE).
-
-Melalui penelitian ini, diharapkan dapat diketahui algoritma yang memberikan performa terbaik dalam memprediksi konsumsi energi listrik berdasarkan data pengujian. Hasil penelitian juga dapat menjadi dasar pengembangan sistem Smart Energy Meter berbasis ESP32 yang tidak hanya melakukan pengukuran dan pemantauan energi listrik, tetapi juga memiliki kemampuan prediksi konsumsi energi.
+Hasil penelitian diharapkan dapat menentukan algoritma terbaik dalam memprediksi konsumsi energi listrik serta menjadi dasar pengembangan Smart Energy Meter berbasis ESP32 yang dilengkapi kemampuan prediksi konsumsi energi.
 
 ## 2. Rumusan Masalah
 
