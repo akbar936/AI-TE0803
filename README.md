@@ -354,5 +354,18 @@ python dataset.py
 
 ---
 
+# Referensi
+
+https://jurnal.stkippgritulungagung.ac.id/index.php/jipi/article/view/9189
+
+https://journal-isi.org/index.php/isi/article/view/959/480
+
+https://journal.undiknas.ac.id/index.php/tiers/article/view/2475/690
+
+https://jurnal.uniraya.ac.id/index.php/JI/article/view/360/299
+
+https://electrician.unila.ac.id/index.php/ojs/article/view/2143/365
+
+
 **Catatan penggunaan:** proyek ini merupakan implementasi eksperimen Machine Learning untuk simulasi dan evaluasi prediksi konsumsi energi listrik. Hasilnya belum otomatis menjadi model yang berjalan pada ESP32. Integrasi ke Energy Meter ESP32 memerlukan tahap lanjutan, seperti pemilihan model, ekspor model atau parameter, dan penyesuaian kemampuan komputasi perangkat.
 """
