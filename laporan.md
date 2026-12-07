@@ -89,6 +89,82 @@ Target penelitian adalah estimasi konsumsi energi harian dalam kWh/hari yang dib
 | RMSE | Memberikan penalti lebih besar terhadap kesalahan besar | Semakin kecil semakin baik |
 | MAPE | Mengukur kesalahan prediksi dalam persentase | Semakin kecil semakin baik |
 
+## 9. Evaluasi Model
+
+Evaluasi model dilakukan untuk mengetahui tingkat kesalahan hasil prediksi dibandingkan dengan nilai aktual. Pada penelitian ini digunakan tiga metrik evaluasi, yaitu Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), dan Mean Absolute Percentage Error (MAPE).
+
+### 8.1 Mean Absolute Error (MAE)
+
+MAE merupakan metrik yang digunakan untuk menghitung rata-rata nilai absolut dari selisih antara hasil prediksi dan nilai aktual.
+
+**Rumus:**
+
+$$
+MAE = \frac{1}{n}\sum_{i=1}^{n}|y_i-\hat{y}_i|
+$$
+
+**Keterangan:**
+- $n$ = Jumlah data pengujian.
+- $y_i$ = Nilai aktual.
+- $\hat{y}_i$ = Nilai hasil prediksi.
+- $|y_i-\hat{y}_i|$ = Selisih absolut antara nilai aktual dan prediksi.
+
+**Interpretasi:** Semakin kecil nilai MAE, semakin kecil rata-rata kesalahan prediksi model.
+
+### 8.2 Root Mean Squared Error (RMSE)
+
+RMSE merupakan metrik yang digunakan untuk menghitung akar dari rata-rata kuadrat selisih antara nilai aktual dan hasil prediksi. Metrik ini memberikan penalti lebih besar terhadap kesalahan prediksi yang besar.
+
+**Rumus:**
+
+$$
+RMSE = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2}
+$$
+
+**Keterangan:**
+- $n$ = Jumlah data pengujian.
+- $y_i$ = Nilai aktual.
+- $\hat{y}_i$ = Nilai hasil prediksi.
+- $(y_i-\hat{y}_i)^2$ = Kuadrat selisih antara nilai aktual dan prediksi.
+
+**Interpretasi:** Semakin kecil nilai RMSE, semakin kecil kesalahan prediksi. Nilai RMSE yang besar menunjukkan adanya kesalahan prediksi yang relatif besar.
+
+### 8.3 Mean Absolute Percentage Error (MAPE)
+
+MAPE merupakan metrik yang digunakan untuk menghitung rata-rata kesalahan absolut hasil prediksi dalam bentuk persentase terhadap nilai aktual.
+
+**Rumus:**
+
+$$
+MAPE = \frac{100\%}{n}\sum_{i=1}^{n}
+\left|\frac{y_i-\hat{y}_i}{y_i}\right|
+$$
+
+**Keterangan:**
+- $n$ = Jumlah data aktual yang digunakan dalam perhitungan.
+- $y_i$ = Nilai aktual.
+- $\hat{y}_i$ = Nilai hasil prediksi.
+- $\left|\frac{y_i-\hat{y}_i}{y_i}\right|$ = Kesalahan relatif terhadap nilai aktual.
+
+**Interpretasi:** Semakin kecil nilai MAPE, semakin kecil rata-rata kesalahan prediksi dalam bentuk persentase.
+
+**Catatan:** MAPE tidak dapat dihitung secara normal ketika nilai aktual bernilai nol karena terjadi pembagian dengan nol. Dalam implementasi program ini, nilai aktual nol dikecualikan dari perhitungan MAPE.
+
+### 8.4 Perbandingan Metrik Evaluasi
+
+| Metrik | Tujuan Pengukuran | Satuan | Kriteria |
+|---|---|---|---|
+| MAE | Rata-rata kesalahan absolut | kWh | Semakin kecil semakin baik |
+| RMSE | Kesalahan dengan penalti lebih besar untuk error besar | kWh | Semakin kecil semakin baik |
+| MAPE | Rata-rata kesalahan relatif | Persen (%) | Semakin kecil semakin baik |
+
+### 8.5 Penentuan Algoritma Terbaik
+
+Penentuan algoritma terbaik dilakukan dengan membandingkan nilai MAE, RMSE, dan MAPE dari seluruh algoritma yang diuji, yaitu Decision Tree Regressor, Random Forest Regressor, SVR, ARIMA, dan LSTM.
+
+Algoritma dengan nilai kesalahan yang lebih rendah menunjukkan performa prediksi yang lebih baik pada data pengujian. MAE dan RMSE digunakan untuk melihat besarnya kesalahan dalam satuan energi, sedangkan MAPE digunakan untuk melihat kesalahan relatif dalam bentuk persentase.
+
+Hasil evaluasi ketiga metrik digunakan secara bersama-sama untuk memperoleh kesimpulan mengenai performa masing-masing algoritma.
 Algoritma terbaik ditentukan berdasarkan hasil evaluasi pada data pengujian yang sama. Grafik aktual dan prediksi juga digunakan untuk membantu menganalisis kemampuan setiap algoritma dalam mengikuti pola konsumsi energi.
 
 ## 9. Ruang Lingkup dan Batasan Penelitian
