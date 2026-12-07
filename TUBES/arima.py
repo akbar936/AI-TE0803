@@ -1,33 +1,57 @@
 import numpy as np
+import pandas as pd
+
 from statsmodels.tsa.arima.model import ARIMA
+
 from dataset import load_dataset
 from evaluation import save_prediction
 
 
 def run():
-    data = load_dataset()
-    history = data["y_train_full"].astype(float).copy()
 
-    # Rolling one-step-ahead forecast:
-    # prediksi satu hari, masukkan nilai aktual hari tersebut
-    # ke histori, lalu prediksi hari berikutnya.
-    model_fit = ARIMA(history, order=(2, 1, 2)).fit()
+    data = load_dataset()
+
+    # Mengubah data menjadi index numerik berurutan
+    y_train = pd.Series(
+        data["y_train_full"].to_numpy(),
+        index=pd.RangeIndex(
+            len(data["y_train_full"])
+        )
+    )
+
+    # Training ARIMA
+    model = ARIMA(
+        y_train,
+        order=(2, 1, 2)
+    )
+
+    model_fit = model.fit()
+
     predictions = []
 
-    for actual_value in data["y_test"].astype(float):
-        forecast = model_fit.forecast(steps=1)
-        predictions.append(float(forecast.iloc[0] if hasattr(
-            forecast, "iloc"
-        ) else forecast[0]))
+    # Rolling one-step-ahead prediction
+    for actual_value in data["y_test"].to_numpy():
 
-        # Update histori dengan nilai aktual, tanpa melatih ulang
-        # seluruh parameter ARIMA dari awal.
+        # Prediksi satu hari berikutnya
+        forecast = model_fit.forecast(steps=1)
+
+        predictions.append(float(forecast.iloc[0]))
+
+        # Memasukkan nilai aktual ke histori
         model_fit = model_fit.append(
-            [actual_value], refit=False
+            [float(actual_value)],
+            refit=False
         )
 
-    prediction = np.asarray(predictions)
-    save_prediction("ARIMA", data["y_test"], prediction)
+    prediction = np.array(predictions)
+
+    # Evaluasi
+    save_prediction(
+        "ARIMA",
+        data["y_test"],
+        prediction
+    )
+
     return data["y_test"], prediction
 
 
