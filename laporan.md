@@ -83,14 +83,6 @@ Target penelitian adalah estimasi konsumsi energi harian dalam kWh/hari yang dib
 
 ## 8. Metode Evaluasi
 
-| Metrik | Fungsi | Kriteria |
-|---|---|---|
-| MAE | Mengukur rata-rata kesalahan absolut | Semakin kecil semakin baik |
-| RMSE | Memberikan penalti lebih besar terhadap kesalahan besar | Semakin kecil semakin baik |
-| MAPE | Mengukur kesalahan prediksi dalam persentase | Semakin kecil semakin baik |
-
-Evaluasi model dilakukan untuk mengetahui tingkat kesalahan hasil prediksi dibandingkan dengan nilai aktual. Pada penelitian ini digunakan tiga metrik evaluasi, yaitu Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), dan Mean Absolute Percentage Error (MAPE).
-
 ### 8.1 Mean Absolute Error (MAE)
 
 MAE merupakan metrik yang digunakan untuk menghitung rata-rata nilai absolut dari selisih antara hasil prediksi dan nilai aktual.
