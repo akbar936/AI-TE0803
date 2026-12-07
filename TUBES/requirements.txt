@@ -1,0 +1,7 @@
+ucimlrepo
+pandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+tensorflow
