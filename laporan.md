@@ -89,8 +89,6 @@ Target penelitian adalah estimasi konsumsi energi harian dalam kWh/hari yang dib
 | RMSE | Memberikan penalti lebih besar terhadap kesalahan besar | Semakin kecil semakin baik |
 | MAPE | Mengukur kesalahan prediksi dalam persentase | Semakin kecil semakin baik |
 
-## 9. Evaluasi Model
-
 Evaluasi model dilakukan untuk mengetahui tingkat kesalahan hasil prediksi dibandingkan dengan nilai aktual. Pada penelitian ini digunakan tiga metrik evaluasi, yaitu Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), dan Mean Absolute Percentage Error (MAPE).
 
 ### 8.1 Mean Absolute Error (MAE)
