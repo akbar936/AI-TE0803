@@ -208,3 +208,16 @@ Penelitian ini diharapkan menghasilkan:
 4. Tabel perbandingan MAE, RMSE, dan MAPE.
 5. Kesimpulan mengenai algoritma yang memiliki performa terbaik berdasarkan hasil pengujian.
 6. Rekomendasi pengembangan sistem Smart Energy Meter berbasis ESP32 dan PZEM-004T.
+
+# Referensi
+
+https://jurnal.stkippgritulungagung.ac.id/index.php/jipi/article/view/9189
+
+https://journal-isi.org/index.php/isi/article/view/959/480
+
+https://journal.undiknas.ac.id/index.php/tiers/article/view/2475/690
+
+https://jurnal.uniraya.ac.id/index.php/JI/article/view/360/299
+
+https://electrician.unila.ac.id/index.php/ojs/article/view/2143/365
+
